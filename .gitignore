@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+android
+ios
+*.local
+.DS_Store
+.env.example
+README.md
