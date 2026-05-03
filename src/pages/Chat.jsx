@@ -8,7 +8,7 @@ function formatTime(dateStr) {
   if (!dateStr) return '';
   return new Date(dateStr).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
 }
-
+//
 function getInitials(name) {
   if (!name) return '?';
   return name.split(' ').map(p => p[0]).join('').toUpperCase().slice(0, 2);
